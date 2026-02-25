@@ -1,11 +1,146 @@
-<!doctype html>
-<html>
-  <head>
-    <title>Module 4 Solution</title>
-  </head>
-  <body>
-    <script src="SpeakHello.js"></script>
-    <script src="SpeakGoodBye.js"></script>
-    <script src="script.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consulting Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0066cc, #0099ff);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+    nav a {
+      font-weight: bold;
+      text-decoration: none;
+      color: #0066cc;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #0066cc;
+    }
+    .services {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr 1fr;
+    }
+    .service-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      background: #fafafa;
+    }
+    .service-card h3 {
+      margin-top: 0;
+      color: #005599;
+    }
+    .btn-contact {
+      display: block;
+      width: 180px;
+      margin: 30px auto 0;
+      padding: 12px;
+      text-align: center;
+      background: #0066cc;
+      color: white;
+      font-size: 1.1rem;
+      text-decoration: none;
+      border-radius: 50px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f1f1f1;
+      color: #444;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Professional Consulting Services</h1>
+  <p>Helping your business grow with strategy, tech & development solutions.</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="services">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>End-to-End Implementation</h3>
+      <p>Full project delivery from planning to launch with best practices and quality code.</p>
+    </div>
+    <div class="service-card">
+      <h3>Team Collaboration</h3>
+      <p>Work with remote teams or lead development efforts for mission-critical systems.</p>
+    </div>
+    <div class="service-card">
+      <h3>Technical Mentoring</h3>
+      <p>Guidance on architecture, design, and performance optimization for engineering teams.</p>
+    </div>
+    <div class="service-card">
+      <h3>Consulting Strategy</h3>
+      <p>Make your tech roadmap and business strategy more effective and goal-oriented.</p>
+    </div>
+  </div>
+</div>
+
+<div class="container" id="skills">
+  <h2 class="section-title">Core Skills</h2>
+  <ul>
+    <li>Front-end: HTML, CSS, JavaScript, React</li>
+    <li>Back-end: Node.js, APIs, Cloud Services</li>
+    <li>Responsive & Modern UI Development</li>
+    <li>Performance, SEO & Accessibility</li>
+  </ul>
+</div>
+
+<div class="container" id="contact">
+  <h2 class="section-title">Get In Touch</h2>
+  <p style="text-align:center;">
+    Email us at: <strong>consult@yourdomain.com</strong> or click below to send a message.
+  </p>
+  <a class="btn-contact" href="mailto:consult@yourdomain.com">Contact Us</a>
+</div>
+
+<footer>
+  &copy; 2026 Your Consulting Company — All rights reserved.
+</footer>
+
+</body>
 </html>
